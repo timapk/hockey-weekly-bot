@@ -1,0 +1,13 @@
+services:
+  - type: worker
+    name: hockey-weekly-telegram-bot
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: CHAT_ID
+        sync: false
+      - key: TIMEZONE
+        value: Europe/Moscow
